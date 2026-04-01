@@ -1,0 +1,23 @@
+# -------- Backend --------
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+pymysql
+passlib[bcrypt]
+python-jose
+email-validator
+
+# -------- Frontend --------
+streamlit
+requests
+
+# -------- ML / Image Processing --------
+opencv-python
+numpy
+tensorflow
+keras
+scikit-learn
+matplotlib
+pandas
+pillow
